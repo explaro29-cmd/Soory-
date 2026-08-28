@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Operation: Make Her Smile 🧸</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    min-height:100vh;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ffd9e8,#e5d9ff,#d8f7ff);
+    background-size:300% 300%;
+    animation:bg 10s ease infinite;
+    overflow-x:hidden;
+    color:#624d60;
+}
+
+@keyframes bg{
+    0%{background-position:0 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0 50%}
+}
+
+.card{
+    width:92%;
+    max-width:650px;
+    min-height:650px;
+    margin:25px auto;
+    padding:25px 20px 65px;
+    background:rgba(255,255,255,.94);
+    border-radius:35px;
+    box-shadow:0 25px 70px #62465a35;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.page{display:none}
+.page.active{
+    display:block;
+    animation:appear .55s ease;
+}
+
+@keyframes appear{
+    from{opacity:0;transform:translateY(25px) scale(.96)}
+    to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+h1{
+    font-family:Georgia,serif;
+    color:#704b64;
+    font-size:clamp(34px,9vw,55px);
+    margin:12px 0 20px;
+}
+
+p{
+    line-height:1.7;
+    font-size:17px;
+}
+
+.teddy{
+    font-size:100px;
+    display:inline-block;
+    margin-top:25px;
+    animation:teddyDance .7s infinite alternate;
+}
+
+@keyframes teddyDance{
+    from{transform:rotate(-8deg) translateY(0)}
+    to{transform:rotate(8deg) translateY(-13px)}
+}
+
+.label{
+    margin-top:20px;
+    color:#c15c88;
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.box{
+    max-width:520px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:24px;
+    background:#fff2f8;
+    border:2px dashed #e4b6ca;
+    line-height:1.7;
+    font-weight:bold;
+}
+
+button{
+    border:0;
+    padding:14px 22px;
+    margin:7px 3px;
+    border-radius:50px;
+    color:white;
+    font-weight:bold;
+    font-size:15px;
+    cursor:pointer;
+    background:linear-gradient(135deg,#ff6598,#8067db);
+    box-shadow:0 8px 20px #68445d25;
+    transition:.2s;
+}
+
+button:hover{
+    transform:translateY(-3px) scale(1.04);
+}
+
+button:active{
+    transform:scale(.94);
+}
+
+.green{background:linear-gradient(135deg,#53bf9a,#358775)}
+.yellow{background:linear-gradient(135deg,#f3ba43,#e57939)}
+.red{background:linear-gradient(135deg,#ff7272,#d64e72)}
+.blue{background:linear-gradient(135deg,#5fa9ed,#7064d5)}
+
+.meter{
+    height:27px;
+    background:#eee;
+    border-radius:30px;
+    overflow:hidden;
+    margin:20px auto 8px;
+    max-width:520px;
+}
+
+.fill{
+    width:70%;
+    height:100%;
+    background:linear-gradient(90deg,#62c79e,#ffd05b,#ff6666);
+    transition:1s;
+}
+
+.game{
+    height:290px;
+    max-width:520px;
+    margin:20px auto;
+    border-radius:25px;
+    border:2px solid #ead3e1;
+    background:linear-gradient(#eefaff,#fff1f8);
+    position:relative;
+    overflow:hidden;
+}
+
+.catchHeart{
+    position:absolute;
+    font-size:36px;
+    cursor:pointer;
+    animation:heartPop .2s;
+}
+
+@keyframes heartPop{
+    from{transform:scale(0)}
+    to{transform:scale(1)}
+}
+
+textarea{
+    width:95%;
+    height:130px;
+    border:2px solid #e4bfd0;
+    border-radius:22px;
+    padding:15px;
+    font-size:16px;
+    outline:none;
+    resize:none;
+}
+
+.progress{
+    position:absolute;
+    bottom:18px;
+    left:0;
+    right:0;
+    font-size:12px;
+    color:#b68da2;
+}
+
+.popup{
+    display:none;
+    position:fixed;
+    z-index:5000;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:88%;
+    max-width:420px;
+    padding:30px;
+    background:white;
+    border-radius:30px;
+    box-shadow:0 25px 90px #0005;
+    text-align:center;
+}
+
+.popup.show{display:block}
+
+.popupEmoji{font-size:65px}
+
+.float{
+    position:fixed;
+    z-index:4000;
+    pointer-events:none;
+    top:-40px;
+    font-size:27px;
+    animation:fall 3.5s linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+.explode{
+    position:fixed;
+    z-index:4000;
+    left:50%;
+    top:50%;
+    font-size:30px;
+    pointer-events:none;
+    transition:1.5s ease;
+}
+
+.small{
+    font-size:13px;
+    color:#a77b91;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<!-- PAGE 1 -->
+<section class="page active" id="p1">
+
+<div class="teddy">🧸</div>
+
+<div class="label">OPERATION: MAKE HER SMILE</div>
+
+<h1>Hey Queen 👑</h1>
+
+<p>
+🚨 Emergency situation detected!<br><br>
+Someone is upset... 😭<br>
+Teddy has been called for backup.
+</p>
+
+<div class="box">
+🧸 Teddy's plan:<br>
+Sorry + care + a little stupidity 😂
+</div>
+
+<button onclick="next(2)">
+START MISSION 🚀
+</button>
+
+</section>
+
+
+<!-- PAGE 2 -->
+<section class="page" id="p2">
+
+<div class="teddy">🧸</div>
+
+<div class="label">MOOD SCANNER</div>
+
+<h1>Current Mood 😭</h1>
+
+<div class="meter">
+<div class="fill" id="moodFill"></div>
+</div>
+
+<b id="moodText">70% Naraz 😭</b>
+
+<div class="box" id="scanText">
+Scanner ready...
+</div>
+
+<button class="yellow" onclick="scan()">
+SCAN AGAIN 🔄
+</button>
+
+<br>
+
+<button onclick="next(3)">
+CONTINUE ➡️
+</button>
+
+</section>
+
+
+<!-- PAGE 3 -->
+<section class="page" id="p3">
+
+<div class="teddy">🤖</div>
+
+<div class="label">VERY SERIOUS AI</div>
+
+<h1>Queen AI 🤖</h1>
+
+<p>
+AI is calculating the correct apology...
+</p>
+
+<div class="box" id="aiText">
+Waiting for calculation...
+</div>
+
+<button onclick="ai()">
+CALCULATE 😂
+</button>
+
+<br>
+
+<button onclick="next(4)">
+NEXT ➡️
+</button>
+
+</section>
+
+
+<!-- PAGE 4 -->
+<section class="page" id="p4">
+
+<div class="teddy">🤡</div>
+
+<div class="label">EXCUSE DEPARTMENT</div>
+
+<h1>Bad Excuse Generator</h1>
+
+<div class="box" id="excuseText">
+Click below for an extremely bad excuse 😂
+</div>
+
+<button class="yellow" onclick="excuse()">
+GENERATE 🎲
+</button>
+
+<div class="box" id="compliment">
+👑 Queen scanner is sleeping...
+</div>
+
+<button class="blue" onclick="compliment()">
+SCAN QUEEN 👑
+</button>
+
+<br>
+
+<button onclick="next(5)">
+NEXT 😂
+</button>
+
+</section>
+
+
+<!-- PAGE 5 -->
+<section class="page" id="p5">
+
+<div class="teddy">🥺</div>
+
+<div class="label">THE ACTUAL APOLOGY</div>
+
+<h1>I'm Sorry 💗</h1>
+
+<div class="box">
+
+I know meri wajah se ap upset hui ho.<br><br>
+
+Main excuse nahi banaunga.<br>
+Bas genuinely **sorry**. 🥺<br><br>
+
+Aur agar ap abhi baat nahi karna chahti,
+that's completely okay.<br><br>
+
+apka peace aur tabiyat pehle. 🤍
+
+</div>
+
+<button class="green" onclick="sorryYes()">
+I ACCEPT YOUR SORRY 💗
+</button>
+
+<button class="red" onclick="sorryNo()">
+NOT YET 😐
+</button>
+
+<div class="box" id="sorryReply">
+</div>
+
+<button onclick="next(6)">
+NEXT ➡️
+</button>
+
+</section>
+
+
+<!-- PAGE 6 -->
+<section class="page" id="p6">
+
+<div class="label">SMALL GAME 🎮</div>
+
+<h1>Catch Hearts 💗</h1>
+
+<p>
+10 seconds mein jitne hearts pakro!
+</p>
+
+<h3>
+Score: <span id="score">0</span>
+</h3>
+
+<div class="game" id="game"></div>
+
+<button class="green" onclick="startGame()">
+START 🎮
+</button>
+
+<br>
+
+<button onclick="next(7)">
+SKIP ➡️
+</button>
+
+</section>
+
+
+<!-- PAGE 7 -->
+<section class="page" id="p7">
+
+<div class="teddy">🕵️</div>
+
+<div class="label">SECRET REPORT</div>
+
+<h1>Teddy Investigation 🔍</h1>
+
+<div class="box" id="report">
+🔐 Report locked...
+</div>
+
+<button onclick="report()">
+OPEN REPORT 🔓
+</button>
+
+<br>
+
+<button onclick="next(8)">
+NEXT ➡️
+</button>
+
+</section>
+
+
+<!-- PAGE 8 -->
+<section class="page" id="p8">
+
+<div class="teddy">🎁</div>
+
+<div class="label">MYSTERY BOX</div>
+
+<h1>Open Me 👀</h1>
+
+<p>
+Teddy found something...
+</p>
+
+<div class="box" id="mystery">
+🎁 ??? 
+</div>
+
+<button class="yellow" onclick="mystery()">
+OPEN 🎁
+</button>
+
+<br>
+
+<button onclick="next(9)">
+NEXT ➡️
+</button>
+
+</section>
+
+
+<!-- PAGE 9 -->
+<section class="page" id="p9">
+
+<div class="teddy">🎉</div>
+
+<div class="label">MISSION STATUS</div>
+
+<h1>Almost Done! 👑</h1>
+
+<div class="box">
+
+🧸 Teddy: Tired<br>
+😂 Jokes: Unlimited<br>
+💗 Hearts: Maximum<br>
+👑 Queen: Still Queen<br>
+🎯 Mission: Almost Complete
+
+</div>
+
+<button class="green" onclick="celebrate()">
+CELEBRATE 🎉
+</button>
+
+<button onclick="hearts()">
+HEART EXPLOSION 💗
+</button>
+
+<button onclick="fireworks()">
+FIREWORKS ✨
+</button>
+
+<button class="yellow" onclick="teddyTalk()">
+ASK TEDDY 🧸
+</button>
+
+<br>
+
+<button class="red" onclick="finalSurprise()">
+FINAL SURPRISE 🎁
+</button>
+
+<br>
+
+<button onclick="next(10)">
+ONE LAST THING 💌
+</button>
+
+</section>
+
+
+<!-- PAGE 10 -->
+<section class="page" id="p10">
+
+<div class="teddy">🌸</div>
+
+<div class="label">NO PRESSURE</div>
+
+<h1>Take Care 🤍</h1>
+
+<div class="box">
+
+Agar ap naraz ho,
+to mujh sa bt kr lan shyd thk ho jain  🤍<br><br>
+
+Agar tabiyat kharab hai,
+please rest karo aur apna khayal rakho. 🌸<br><br>
+
+Reply zaroori nahi.<br>
+Bas jaldi theek ho jain 🧸
+
+</div>
+
+<button class="green" onclick="finalSmile()">
+ONE LAST SURPRISE ✨
+</button>
+
+<br>
+
+<button onclick="restart()">
+START AGAIN 🔄
+</button>
+
+<p class="small">
+Made with 1% coding skill + 99% panic 😂
+</p>
+
+</section>
+
+<div class="progress" id="progress">
+1 / 10
+</div>
+
+</div>
+
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+
+<div class="popupEmoji" id="popEmoji">😂</div>
+
+<h2 id="popTitle">SURPRISE</h2>
+
+<p id="popText"></p>
+
+<button onclick="closePopup()">
+OKAY 😂
+</button>
+
+</div>
+
+
+<script>
+
+/* =========================
+   PAGE SYSTEM
+========================= */
+
+function next(n){
+
+    document.querySelectorAll(".page")
+    .forEach(function(page){
+        page.classList.remove("active");
+    });
+
+    document
+    .getElementById("p"+n)
+    .classList.add("active");
+
+    document
+    .getElementById("progress")
+    .innerHTML=n+" / 10";
+
+    window.scrollTo(0,0);
+
+    beep();
+}
+
+
+/* =========================
+   SIMPLE SOUND
+========================= */
+
+function beep(){
+
+    try{
+
+        var AudioCtx =
+        window.AudioContext ||
+        window.webkitAudioContext;
+
+        var ctx=new AudioCtx();
+
+        var osc=ctx.createOscillator();
+
+        var gain=ctx.createGain();
+
+        osc.frequency.value=600;
+
+        gain.gain.value=.04;
+
+        osc.connect(gain);
+
+        gain.connect(ctx.destination);
+
+        osc.start();
+
+        osc.stop(ctx.currentTime+.08);
+
+    }catch(e){}
+
+}
+
+
+/* =========================
+   SCANNER
+========================= */
+
+function scan(){
+
+    var value=
+    Math.floor(Math.random()*75)+15;
+
+    document
+    .getElementById("moodFill")
+    .style.width=value+"%";
+
+    document
+    .getElementById("moodText")
+    .innerHTML=
+    value+"% Naraz "+
+    (value>70?"😭":value>45?"😐":"😂");
+
+    var messages=[
+
+        "🚨 Chocolate required immediately 🍫",
+
+        "🧸 Teddy is negotiating...",
+
+        "📡 Smile signal detected!",
+
+        "😂 Situation slightly improving.",
+
+        "⚠️ More jokes required.",
+
+        "🧸 Teddy requests backup."
+
+    ];
+
+    document
+    .getElementById("scanText")
+    .innerHTML=
+    messages[
+        Math.floor(
+            Math.random()*messages.length
+        )
+    ];
+
+    beep();
+}
+
+
+/* =========================
+   AI
+========================= */
+
+function ai(){
+
+    var results=[
+
+        "🤖 Diagnosis: Needs rest + kindness.",
+
+        "🤖 Diagnosis: Teddy should stop talking.",
+
+        "🤖 Diagnosis: Smile probability increasing 😂",
+
+        "🤖 Diagnosis: Queen detected 👑",
+
+        "🤖 Diagnosis: Chocolate may help 🍫",
+
+        "🤖 Diagnosis: Sincere apology recommended."
+
+    ];
+
+    document
+    .getElementById("aiText")
+    .innerHTML=
+    results[
+        Math.floor(Math.random()*results.length)
+    ];
+
+    beep();
+}
+
+
+/* =========================
+   EXCUSES
+========================= */
+
+function excuse(){
+
+    var list=[
+
+        "📶 WiFi ne mujhe distract kar diya.",
+
+        "🧠 Brain.exe stopped working.",
+
+        "🧸 Teddy ne kaha tha ye idea acha hai.",
+
+        "☕ Chai ne mera focus chura liya.",
+
+        "🚀 Mera common sense vacation par tha.",
+
+        "🤡 Mere paas koi valid excuse nahi hai 😂"
+
+    ];
+
+    document
+    .getElementById("excuseText")
+    .innerHTML=
+    list[
+        Math.floor(Math.random()*list.length)
+    ];
+
+    beep();
+}
+
+
+/* =========================
+   COMPLIMENT
+========================= */
+
+function compliment(){
+
+    var list=[
+
+        "👑 Queen status confirmed!",
+
+        "🚨 Cuteness detected!",
+
+        "🧸 Teddy officially approves.",
+
+        "✨ Royal mode activated.",
+
+        "💗 Certified Cutie Pie.",
+
+        "😂 Smile signal detected!"
+
+    ];
+
+    document
+    .getElementById("compliment")
+    .innerHTML=
+    list[
+        Math.floor(Math.random()*list.length)
+    ];
+
+    beep();
+}
+
+
+/* =========================
+   APOLOGY BUTTONS
+========================= */
+
+function sorryYes(){
+
+    document
+    .getElementById("sorryReply")
+    .innerHTML=
+    "😭💗 Teddy is celebrating!";
+
+    celebrate();
+}
+
+
+function sorryNo(){
+
+    document
+    .getElementById("sorryReply")
+    .innerHTML=
+    "That's okay. 🤍<br><br>"+
+    "No pressure. Take your time. 🌸";
+
+    hearts();
+}
+
+
+/* =========================
+   HEART GAME
+========================= */
+
+var playing=false;
+var score=0;
+var timer;
+
+function startGame(){
+
+    if(playing)return;
+
+    playing=true;
+    score=0;
+
+    document
+    .getElementById("score")
+    .innerHTML=score;
+
+    document
+    .getElementById("game")
+    .innerHTML="";
+
+    timer=setInterval(
+        createHeart,
+        500
+    );
+
+    setTimeout(function(){
+
+        clearInterval(timer);
+
+        playing=false;
+
+        showPopup(
+            "🎮 GAME OVER!",
+            "Final Score: "+score+" 💗"
+        );
+
+    },10000);
+}
+
+
+function createHeart(){
+
+    if(!playing)return;
+
+    var game=
+    document.getElementById("game");
+
+    var h=
+    document.createElement("span");
+
+    h.className="catchHeart";
+
+    h.innerHTML=
+    ["💗","❤️","💖","💕","💘"][
+        Math.floor(Math.random()*5)
+    ];
+
+    h.style.left=
+    Math.random()*88+"%";
+
+    h.style.top=
+    Math.random()*80+"%";
+
+    h.onclick=function(){
+
+        score++;
+
+        document
+        .getElementById("score")
+        .innerHTML=score;
+
+        h.remove();
+
+        beep();
+    };
+
+    game.appendChild(h);
+
+    setTimeout(function(){
+
+        if(h.parentNode)
+            h.remove();
+
+    },1300);
+}
+
+
+/* =========================
+   SECRET REPORT
+========================= */
+
+function report(){
+
+    var reports=[
+
+        "🔍 Queen is officially very important.",
+
+        "🕵️ Teddy has accepted responsibility.",
+
+        "🚨 Smile level needs improvement.",
+
+        "📡 Caring mode activated.",
+
+        "👑 Royal status confirmed.",
+
+        "🧸 Teddy promises to behave."
+
+    ];
+
+    document
+    .getElementById("report")
+    .innerHTML=
+    reports[
+        Math.floor(Math.random()*reports.length)
+    ];
+
+    beep();
+}
+
+
+/* =========================
+   MYSTERY
+========================= */
+
+function mystery(){
+
+    var prizes=[
+
+        "🍫 CHOCOLATE FOUND!",
+
+        "🧸 TEDDY FOUND!",
+
+        "👑 CROWN FOUND!",
+
+        "💗 1000 HEARTS FOUND!",
+
+        "😂 YOU GOT PRANKED!",
+
+        "🌸 A LITTLE SMILE FOUND!",
+
+        "🎁 SECRET KINDNESS FOUND!"
+
+    ];
+
+    document
+    .getElementById("mystery")
+    .innerHTML=
+    prizes[
+        Math.floor(Math.random()*prizes.length)
+    ];
+
+    beep();
+}
+
+
+/* =========================
+   CONFETTI
+========================= */
+
+function celebrate(){
+
+    var items=[
+        "😂","💗","✨",
+        "🎉","🧸","👑",
+        "🌸","🎈","🍫"
+    ];
+
+    for(var i=0;i<60;i++){
+
+        var el=
+        document.createElement("div");
+
+        el.className="float";
+
+        el.innerHTML=
+        items[
+            Math.floor(Math.random()*items.length)
+        ];
+
+        el.style.left=
+        Math.random()*100+"vw";
+
+        el.style.animationDuration=
+        (2+Math.random()*2)+"s";
+
+        document.body.appendChild(el);
+
+        setTimeout(function(x){
+            x.remove();
+        },4000,el);
+    }
+
+    beep();
+}
+
+
+/* =========================
+   FIREWORKS
+========================= */
+
+function fireworks(){
+
+    var items=[
+        "✨","🎉","💥",
+        "⭐","💗","🎈"
+    ];
+
+    for(var i=0;i<45;i++){
+
+        var el=
+        document.createElement("div");
+
+        el.className="float";
+
+        el.innerHTML=
+        items[
+            Math.floor(Math.random()*items.length)
+        ];
+
+        el.style.left=
+        Math.random()*100+"vw";
+
+        el.style.animationDuration="2.5s";
+
+        document.body.appendChild(el);
+
+        setTimeout(function(x){
+            x.remove();
+        },3000,el);
+    }
+
+    beep();
+}
+
+
+/* =========================
+   HEART EXPLOSION
+========================= */
+
+function hearts(){
+
+    var items=[
+        "💗","💖","💕",
+        "❤️","💘"
+    ];
+
+    for(var i=0;i<35;i++){
+
+        var el=
+        document.createElement("div");
+
+        el.className="explode";
+
+        el.innerHTML=
+        items[
+            Math.floor(Math.random()*items.length)
+        ];
+
+        document.body.appendChild(el);
+
+        var x=
+        (Math.random()-.5)*700;
+
+        var y=
+        (Math.random()-.5)*700;
+
+        setTimeout(function(
+            element,
+            xx,
+            yy
+        ){
+
+            element.style.transform=
+            "translate("+xx+"px,"+yy+"px)";
+
+            element.style.opacity="0";
+
+        },50,el,x,y);
+
+        setTimeout(function(x){
+            x.remove();
+        },1700,el);
+    }
+
+    beep();
+}
+
+
+/* =========================
+   TEDDY
+========================= */
+
+function teddyTalk(){
+
+    showPopup(
+        "🧸 TEDDY REPORT",
+        "Teddy says:<br><br>"+
+        "Main bhi sorry bolta hoon 😂<br><br>"+
+        "Ab Queen ko rest karne do. 🤍"
+    );
+
+}
+
+
+/* =========================
+   FINAL SURPRISE
+========================= */
+
+function finalSurprise(){
+
+    celebrate();
+    fireworks();
+    hearts();
+
+    setTimeout(function(){
+
+        showPopup(
+            "👑 FINAL SURPRISE",
+            "Mission almost complete!<br><br>"+
+            "🧸 Teddy survived.<br>"+
+            "😂 Website survived.<br>"+
+            "💗 Hearts survived.<br><br>"+
+            "Ab sirf smile baqi hai. 🌸"
+        );
+
+    },700);
+}
+
+
+/* =========================
+   FINAL SMILE
+========================= */
+
+function finalSmile(){
+
+    celebrate();
+    hearts();
+
+    setTimeout(function(){
+
+        showPopup(
+            "🌸 TAKE CARE",
+            "No pressure to reply. 🤍<br><br>"+
+            "Bas apna khayal rakho,<br>"+
+            "rest karo aur jaldi theek ho jao. 🧸💗"
+        );
+
+    },500);
+}
+
+
+/* =========================
+   POPUP
+========================= */
+
+function showPopup(title,text){
+
+    document
+    .getElementById("popTitle")
+    .innerHTML=title;
+
+    document
+    .getElementById("popText")
+    .innerHTML=text;
+
+    document
+    .getElementById("popup")
+    .classList.add("show");
+}
+
+
+function closePopup(){
+
+    document
+    .getElementById("popup")
+    .classList.remove("show");
+}
+
+
+/* =========================
+   RESTART
+========================= */
+
+function restart(){
+
+    location.reload();
+
+}
+
+</script>
+
+</body>
+</html>
